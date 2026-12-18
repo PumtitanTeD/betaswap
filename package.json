@@ -1,0 +1,50 @@
+{
+  "name": "betaswap",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "BetaSwap — local-first beta testing marketplace simulator",
+  "scripts": {
+    "dev": "vite --port 6000 --strictPort",
+    "dev:6001": "vite --port 6001 --strictPort",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 6000 --strictPort",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:smoke": "vitest run src/app.smoke.test.tsx",
+    "qa:screens": "node scripts/qa-screens.mjs",
+    "qa:flow": "node scripts/qa-flow.mjs",
+    "qa:extras": "node scripts/qa-extras.mjs",
+    "qa:preview": "node scripts/qa-preview.mjs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "tailwind-merge": "^2.5.5",
+    "zod": "^3.24.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.17",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "jsdom": "^25.0.1",
+    "playwright": "^1.65.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
